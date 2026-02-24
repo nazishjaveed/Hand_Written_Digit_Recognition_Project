@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Handwritten Digit Recognition</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Handwritten Digit Recognition Using Flask</h1>
+        <form method="post" action="/" enctype="multipart/form-data">
+            <label for="file-upload" class="custom-file-upload">
+                Choose Image
+            </label>
+            <input id="file-upload" type="file" name="file" accept="image/*">
+            <input type="submit" value="Predict">
+        </form>
+
+        {% if uploaded_image_url %}
+        <!-- <div class="result-container">
+            <h2>Uploaded Image</h2>
+            <img src="{{ url_for('static', filename=uploaded_image_url) }}" alt="Uploaded Image">
+
+            {% if prediction is not none %} -->
+                <h2>Prediction: {{ prediction }}</h2>
+            {% else %}
+                <p>No prediction made.</p>
+            {% endif %}
+        </div>
+        {% endif %}
+
+        {% if error %}
+        <div class="error-message">
+            <p>{{ error }}</p>
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>

@@ -1,0 +1,14 @@
+# Install the following library:  
+#pip freeze > requirements.txt ## This code is used to make the requirements.txt file automatically in the directory
+python -m pip install --upgrade pip
+pip install Flask
+pip install tk
+pip install numpy
+pip install pandas
+pip install mysql-connector-python
+pip install tensorflow
+pip install keras
+pip install Pillow
+pip install CustomTkinterMessagebox
+pip install opencv-python
+python = 3.13.7
